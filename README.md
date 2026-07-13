@@ -7,7 +7,7 @@ Most of my work turns noisy data (parametric, audio, images) into a decision: wh
 ### What I work on
 
 - **Test and measurement.** SMT/FATP test operations, GR&R, SPC, Cpk, FMEA, HIL/SIL validation.
-- **ML on real signals.** CNN and U-Net models on image and acoustic data to denoise, catch outliers, and take hardware out of the line.
+- **ML on real signals.** CNN and U-Net models on image and acoustic data to denoise, catch outliers, and screen faulty product.
 - **Automation and controls.** PLC (Allen-Bradley, Siemens), Ignition HMI, Fanuc robots, servo motion control.
 - **Quant research.** Walk-forward and CPCV evaluation, Deflated Sharpe, PBO, point-in-time universes.
 
